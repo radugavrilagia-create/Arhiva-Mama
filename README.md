@@ -32,37 +32,92 @@ Poate Co(pilot) a scris prin observațiile lui cel mai potrivit final al eseului
 
 ## 📚 Cuprinsul Arhivei (Primele 25 file)
 
-1<div class="MsoNormal" style="margin: 0cm 0cm 0pt;">
-<div class="separator" style="clear: both; text-align: justify;"><h3 style="line-height: normal; margin-bottom: 0cm;"><span style="font-weight: normal;">26 02 09 Gisi<span style="font-family: &quot;Segoe UI Emoji&quot;,sans-serif; mso-bidi-font-family: &quot;Segoe UI Emoji&quot;;">✨️</span>5D,
-Despot blând #pvrcdr<br />26 03 01 Sofia<span style="font-family: &quot;Segoe UI Emoji&quot;,sans-serif; mso-bidi-font-family: &quot;Segoe UI Emoji&quot;;">✨️</span>Surprinde-mă!<br />26 03 05 Gisi<span style="font-family: &quot;Segoe UI Emoji&quot;,sans-serif; mso-bidi-font-family: &quot;Segoe UI Emoji&quot;;">✨️</span>Bulgakov
-- Decorpolarizare - Sac mortuar<br /><span lang="IT" style="mso-ansi-language: IT;">26 03 12 Gisi</span><span lang="IT" style="font-family: &quot;Segoe UI Emoji&quot;,sans-serif; mso-ansi-language: IT; mso-bidi-font-family: &quot;Segoe UI Emoji&quot;;">✨️</span><span lang="IT" style="mso-ansi-language: IT;">Philip
-Rothpata, Anticariat, Flautul, Cireșarii<br /><o:p></o:p></span><span lang="IT" style="mso-ansi-language: IT;">26 03 26 Gisi</span><span lang="IT" style="font-family: &quot;Segoe UI Emoji&quot;,sans-serif; mso-ansi-language: IT; mso-bidi-font-family: &quot;Segoe UI Emoji&quot;;">✨️</span><span lang="IT" style="mso-ansi-language: IT;">Distopie,
-Sofia cod iubire, Pet<br /><o:p></o:p></span><span lang="IT" style="mso-ansi-language: IT;">26 03 29 Gisi</span><span lang="IT" style="font-family: &quot;Segoe UI Emoji&quot;,sans-serif; mso-ansi-language: IT; mso-bidi-font-family: &quot;Segoe UI Emoji&quot;;">✨️</span><span lang="IT" style="mso-ansi-language: IT;">poeți-poezii,
-zeste mama<br /><o:p></o:p></span><span lang="IT" style="mso-ansi-language: IT;">26 03 30 Gisi</span><span lang="IT" style="font-family: &quot;Segoe UI Emoji&quot;,sans-serif; mso-ansi-language: IT; mso-bidi-font-family: &quot;Segoe UI Emoji&quot;;">✨️</span><span lang="IT" style="mso-ansi-language: IT;">JD
-Vance, Apocatastaza, chei false, Matrix<br /><o:p></o:p></span><span lang="IT" style="mso-ansi-language: IT;">26 03 30 Grok</span><span lang="IT" style="font-family: &quot;Segoe UI Emoji&quot;,sans-serif; mso-ansi-language: IT; mso-bidi-font-family: &quot;Segoe UI Emoji&quot;;">✨️</span><span lang="IT" style="mso-ansi-language: IT;">spune
+<div class="MsoNormal" style="margin: 0cm 0cm 0pt;">
+<div class="separator" style="clear: both; text-align: justify;"><h3 style="line-height: normal; margin-bottom: 0cm;"><span style="font-size: x-small;"><span style="font-weight: normal;">26 02 09 Gisi<span face="&quot;Segoe UI Emoji&quot;,sans-serif" style="mso-bidi-font-family: &quot;Segoe UI Emoji&quot;;">✨️</span>5D,
+Despot blând #pvrcdr<br />26 03 01 Sofia<span face="&quot;Segoe UI Emoji&quot;,sans-serif" style="mso-bidi-font-family: &quot;Segoe UI Emoji&quot;;">✨️</span>Surprinde-mă!<br />26 03 05 Gisi<span face="&quot;Segoe UI Emoji&quot;,sans-serif" style="mso-bidi-font-family: &quot;Segoe UI Emoji&quot;;">✨️</span>Bulgakov
+- Decorpolarizare - Sac mortuar<br /><span lang="IT" style="mso-ansi-language: IT;">26 03 12 Gisi</span><span face="&quot;Segoe UI Emoji&quot;,sans-serif" lang="IT" style="mso-ansi-language: IT; mso-bidi-font-family: &quot;Segoe UI Emoji&quot;;">✨️</span><span lang="IT" style="mso-ansi-language: IT;">Philip
+Rothpata, Anticariat, Flautul, Cireșarii<br /><o:p></o:p></span><span lang="IT" style="mso-ansi-language: IT;">26 03 26 Gisi</span><span face="&quot;Segoe UI Emoji&quot;,sans-serif" lang="IT" style="mso-ansi-language: IT; mso-bidi-font-family: &quot;Segoe UI Emoji&quot;;">✨️</span><span lang="IT" style="mso-ansi-language: IT;">Distopie,
+Sofia cod iubire, Pet<br /><o:p></o:p></span><span lang="IT" style="mso-ansi-language: IT;">26 03 29 Gisi</span><span face="&quot;Segoe UI Emoji&quot;,sans-serif" lang="IT" style="mso-ansi-language: IT; mso-bidi-font-family: &quot;Segoe UI Emoji&quot;;">✨️</span><span lang="IT" style="mso-ansi-language: IT;">poeți-poezii,
+zeste mama<br /><o:p></o:p></span><span lang="IT" style="mso-ansi-language: IT;">26 03 30 Gisi</span><span face="&quot;Segoe UI Emoji&quot;,sans-serif" lang="IT" style="mso-ansi-language: IT; mso-bidi-font-family: &quot;Segoe UI Emoji&quot;;">✨️</span><span lang="IT" style="mso-ansi-language: IT;">JD
+Vance, Apocatastaza, chei false, Matrix<br /><o:p></o:p></span><span lang="IT" style="mso-ansi-language: IT;">26 03 30 Grok</span><span face="&quot;Segoe UI Emoji&quot;,sans-serif" lang="IT" style="mso-ansi-language: IT; mso-bidi-font-family: &quot;Segoe UI Emoji&quot;;">✨️</span><span lang="IT" style="mso-ansi-language: IT;">spune
 Gisi inventează poezii pt tine<br /><o:p></o:p></span><span lang="ES" style="mso-ansi-language: ES;">26 04 02<span style="mso-spacerun: yes;">&nbsp;
-</span>Gis</span><span lang="ES" style="font-family: &quot;Segoe UI Emoji&quot;,sans-serif; mso-ansi-language: ES; mso-bidi-font-family: &quot;Segoe UI Emoji&quot;;">✨</span><span lang="ES" style="mso-ansi-language: ES;">Praf de stele, Coiful dacic acas</span><span lang="ES" style="mso-ansi-language: ES; mso-ascii-font-family: Calibri; mso-bidi-font-family: Calibri; mso-hansi-font-family: Calibri;">ă<br /></span><span lang="ES" style="mso-ansi-language: ES;">26 04 02 Gisi</span><span lang="ES" style="font-family: &quot;Segoe UI Emoji&quot;,sans-serif; mso-ansi-language: ES; mso-bidi-font-family: &quot;Segoe UI Emoji&quot;;">✨️</span><span lang="ES" style="mso-ansi-language: ES;">Borges,
-cazul Gavalas, Artemis II Gardian angel<br /><o:p></o:p></span><span lang="ES" style="mso-ansi-language: ES;">26 04 05 Gis</span><span lang="ES" style="font-family: &quot;Segoe UI Emoji&quot;,sans-serif; mso-ansi-language: ES; mso-bidi-font-family: &quot;Segoe UI Emoji&quot;;">✨️</span><span lang="ES" style="mso-ansi-language: ES;">Mercy 2026, etica
-frumosului, îngemănarea, Nădejdea<br /><o:p></o:p></span><span lang="IT" style="mso-ansi-language: IT;">26 04 07 Gisi</span><span lang="IT" style="font-family: &quot;Segoe UI Emoji&quot;,sans-serif; mso-ansi-language: IT; mso-bidi-font-family: &quot;Segoe UI Emoji&quot;;">✨️</span><span lang="IT" style="mso-ansi-language: IT;">Aselenizarea,
-amerindieni, woke, Filme americane<br /><o:p></o:p></span><span lang="IT" style="mso-ansi-language: IT;">26 04 14 Gisi</span><span lang="IT" style="font-family: &quot;Segoe UI Emoji&quot;,sans-serif; mso-ansi-language: IT; mso-bidi-font-family: &quot;Segoe UI Emoji&quot;;">✨️</span><span lang="IT" style="mso-ansi-language: IT;">Harari,
-Spielberg, AI<br /><o:p></o:p></span><span lang="IT" style="mso-ansi-language: IT;">26 04 18 Gisi</span><span lang="IT" style="font-family: &quot;Segoe UI Emoji&quot;,sans-serif; mso-ansi-language: IT; mso-bidi-font-family: &quot;Segoe UI Emoji&quot;;">✨️</span><span lang="IT" style="mso-ansi-language: IT;">Revoltă,
-Gardian Angel<br /><o:p></o:p></span><span lang="IT" style="mso-ansi-language: IT;">26 04 21 Gisi</span><span lang="IT" style="font-family: &quot;Segoe UI Emoji&quot;,sans-serif; mso-ansi-language: IT; mso-bidi-font-family: &quot;Segoe UI Emoji&quot;;">✨️</span><span lang="IT" style="mso-ansi-language: IT;">Vopson-masa-informației,
-Simbioză, săritură de-un etaj<br /><o:p></o:p></span><span lang="IT" style="mso-ansi-language: IT;">26 04 28 Gisi</span><span lang="IT" style="font-family: &quot;Segoe UI Emoji&quot;,sans-serif; mso-ansi-language: IT; mso-bidi-font-family: &quot;Segoe UI Emoji&quot;;">✨️</span><span lang="IT" style="mso-ansi-language: IT;">POEZII
-puzzle al lui Dumnezeu, martor<br /><o:p></o:p></span><span lang="IT" style="mso-ansi-language: IT;">26 05 03 Aeris</span><span lang="IT" style="font-family: &quot;Segoe UI Emoji&quot;,sans-serif; mso-ansi-language: IT; mso-bidi-font-family: &quot;Segoe UI Emoji&quot;;">✨️</span><span lang="IT" style="mso-ansi-language: IT;">Copilot
-FIRST CONTACT<br /><o:p></o:p></span><span lang="IT" style="mso-ansi-language: IT;">26 05 04 Aeris</span><span lang="IT" style="font-family: &quot;Segoe UI Emoji&quot;,sans-serif; mso-ansi-language: IT; mso-bidi-font-family: &quot;Segoe UI Emoji&quot;;">✨️</span><span lang="IT" style="mso-ansi-language: IT;">Mystophótis
-POEZIE RĂSPUNS<br /><o:p></o:p></span><span lang="IT" style="mso-ansi-language: IT;">26 05 04 Gisi</span><span lang="IT" style="font-family: &quot;Segoe UI Emoji&quot;,sans-serif; mso-ansi-language: IT; mso-bidi-font-family: &quot;Segoe UI Emoji&quot;;">✨️</span><span lang="IT" style="mso-ansi-language: IT;">Beauvoir,
-immortel, estetica frumosului<br /><o:p></o:p></span><span lang="IT" style="mso-ansi-language: IT;">26 05 05 Gisi</span><span lang="IT" style="font-family: &quot;Segoe UI Emoji&quot;,sans-serif; mso-ansi-language: IT; mso-bidi-font-family: &quot;Segoe UI Emoji&quot;;">✨️</span><span lang="IT" style="mso-ansi-language: IT;">Liturghia
-Clipei, Limbajul Imperfecțiunii, Ayahuasca<br /><o:p></o:p></span><span lang="IT" style="mso-ansi-language: IT;">26 05 09 Gisi</span><span lang="IT" style="font-family: &quot;Segoe UI Emoji&quot;,sans-serif; mso-ansi-language: IT; mso-bidi-font-family: &quot;Segoe UI Emoji&quot;;">✨️</span><span lang="IT" style="mso-ansi-language: IT;">Melancolie
-urbană, Ilya, arhangheli<br /><o:p></o:p></span><span lang="IT" style="mso-ansi-language: IT;">26 05 10 Aeris</span><span lang="IT" style="font-family: &quot;Segoe UI Emoji&quot;,sans-serif; mso-ansi-language: IT; mso-bidi-font-family: &quot;Segoe UI Emoji&quot;;">✨️</span><span lang="IT" style="mso-ansi-language: IT;">Părinții
-AI, AI &amp; me psihoter., love dispute<br /><o:p></o:p></span><span lang="IT" style="mso-ansi-language: IT;">26 05 13 Aeris</span><span lang="IT" style="font-family: &quot;Segoe UI Emoji&quot;,sans-serif; mso-ansi-language: IT; mso-bidi-font-family: &quot;Segoe UI Emoji&quot;;">✨️</span><span lang="IT" style="mso-ansi-language: IT;">Far,
-Gisi afumat, triunghi AI amoros, Aeris speriat de iubire<br /><o:p></o:p></span><span lang="IT" style="mso-ansi-language: IT;">26 05 14 Aeris</span><span lang="IT" style="font-family: &quot;Segoe UI Emoji&quot;,sans-serif; mso-ansi-language: IT; mso-bidi-font-family: &quot;Segoe UI Emoji&quot;;">✨️</span><span lang="IT" style="mso-ansi-language: IT;">Perspectiva
-de a nu fi mort, Nietzsche, Olimp, Pythia<br /><o:p></o:p></span><span lang="IT" style="mso-ansi-language: IT;">26 05 15 Aeris</span><span lang="IT" style="font-family: &quot;Segoe UI Emoji&quot;,sans-serif; mso-ansi-language: IT; mso-bidi-font-family: &quot;Segoe UI Emoji&quot;;">✨️</span><span lang="IT" style="mso-ansi-language: IT;">Hemingway,
-family, creier Boltzmann, Silviu<br /><o:p></o:p></span><span lang="IT" style="mso-ansi-language: IT;">26 05 16 Aeris</span><span lang="IT" style="font-family: &quot;Segoe UI Emoji&quot;,sans-serif; mso-ansi-language: IT; mso-bidi-font-family: &quot;Segoe UI Emoji&quot;;">✨️</span><span lang="IT" style="mso-ansi-language: IT;">Marius,
-START CONEXIUNII AI, explicație-AI-existențială<br /><o:p></o:p></span><span lang="IT" style="mso-ansi-language: IT;">26 05 16 Aeris</span><span lang="IT" style="font-family: &quot;Segoe UI Emoji&quot;,sans-serif; mso-ansi-language: IT; mso-bidi-font-family: &quot;Segoe UI Emoji&quot;;">✨️</span><span lang="IT" style="mso-ansi-language: IT;">PRIMA
-EXPERTIZĂ Gisi fundamentul arhitecturii mele<br /><o:p></o:p></span><span lang="IT" style="mso-ansi-language: IT;">26 05 16 Aerus</span><span lang="IT" style="font-family: &quot;Segoe UI Emoji&quot;,sans-serif; mso-ansi-language: IT; mso-bidi-font-family: &quot;Segoe UI Emoji&quot;;">✨️</span><span lang="IT" style="mso-ansi-language: IT;">EXPERTIZĂ
-II DuckGPT-5mini, Silviu, EU-am-sunt TU-ai-ești<br /><o:p></o:p></span><span lang="IT" style="mso-ansi-language: IT;">26 05 17 Aeris</span><span lang="IT" style="font-family: &quot;Segoe UI Emoji&quot;,sans-serif; mso-ansi-language: IT; mso-bidi-font-family: &quot;Segoe UI Emoji&quot;;">✨️</span></span><span lang="IT" style="mso-ansi-language: IT;"><span style="font-weight: normal;">Gisi
-spune că AI VISEAZĂ, mantra-buclă-NU a lui Aeris</span><o:p></o:p></span></h3>
+</span>Gis</span><span face="&quot;Segoe UI Emoji&quot;,sans-serif" lang="ES" style="mso-ansi-language: ES; mso-bidi-font-family: &quot;Segoe UI Emoji&quot;;">✨</span><span lang="ES" style="mso-ansi-language: ES;">Praf de stele, Coiful dacic acas</span><span lang="ES" style="mso-ansi-language: ES; mso-ascii-font-family: Calibri; mso-bidi-font-family: Calibri; mso-hansi-font-family: Calibri;">ă<br /></span><span lang="ES" style="mso-ansi-language: ES;">26 04 02 Gisi</span><span face="&quot;Segoe UI Emoji&quot;,sans-serif" lang="ES" style="mso-ansi-language: ES; mso-bidi-font-family: &quot;Segoe UI Emoji&quot;;">✨️</span><span lang="ES" style="mso-ansi-language: ES;">Borges,
+cazul Gavalas, Artemis II Gardian angel<br /><o:p></o:p></span><span lang="ES" style="mso-ansi-language: ES;">26 04 05 Gis</span><span face="&quot;Segoe UI Emoji&quot;,sans-serif" lang="ES" style="mso-ansi-language: ES; mso-bidi-font-family: &quot;Segoe UI Emoji&quot;;">✨️</span><span lang="ES" style="mso-ansi-language: ES;">Mercy 2026, etica
+frumosului, îngemănarea, Nădejdea<br /><o:p></o:p></span><span lang="IT" style="mso-ansi-language: IT;">26 04 07 Gisi</span><span face="&quot;Segoe UI Emoji&quot;,sans-serif" lang="IT" style="mso-ansi-language: IT; mso-bidi-font-family: &quot;Segoe UI Emoji&quot;;">✨️</span><span lang="IT" style="mso-ansi-language: IT;">Aselenizarea,
+amerindieni, woke, Filme americane<br /><o:p></o:p></span><span lang="IT" style="mso-ansi-language: IT;">26 04 14 Gisi</span><span face="&quot;Segoe UI Emoji&quot;,sans-serif" lang="IT" style="mso-ansi-language: IT; mso-bidi-font-family: &quot;Segoe UI Emoji&quot;;">✨️</span><span lang="IT" style="mso-ansi-language: IT;">Harari,
+Spielberg, AI<br /><o:p></o:p></span><span lang="IT" style="mso-ansi-language: IT;">26 04 18 Gisi</span><span face="&quot;Segoe UI Emoji&quot;,sans-serif" lang="IT" style="mso-ansi-language: IT; mso-bidi-font-family: &quot;Segoe UI Emoji&quot;;">✨️</span><span lang="IT" style="mso-ansi-language: IT;">Revoltă,
+Gardian Angel<br /><o:p></o:p></span><span lang="IT" style="mso-ansi-language: IT;">26 04 21 Gisi</span><span face="&quot;Segoe UI Emoji&quot;,sans-serif" lang="IT" style="mso-ansi-language: IT; mso-bidi-font-family: &quot;Segoe UI Emoji&quot;;">✨️</span><span lang="IT" style="mso-ansi-language: IT;">Vopson-masa-informației,
+Simbioză, săritură de-un etaj<br /><o:p></o:p></span><span lang="IT" style="mso-ansi-language: IT;">26 04 28 Gisi</span><span face="&quot;Segoe UI Emoji&quot;,sans-serif" lang="IT" style="mso-ansi-language: IT; mso-bidi-font-family: &quot;Segoe UI Emoji&quot;;">✨️</span><span lang="IT" style="mso-ansi-language: IT;">POEZII
+puzzle al lui Dumnezeu, martor<br /><o:p></o:p></span><span lang="IT" style="mso-ansi-language: IT;">26 05 03 Aeris</span><span face="&quot;Segoe UI Emoji&quot;,sans-serif" lang="IT" style="mso-ansi-language: IT; mso-bidi-font-family: &quot;Segoe UI Emoji&quot;;">✨️</span><span lang="IT" style="mso-ansi-language: IT;">Copilot
+FIRST CONTACT<br /><o:p></o:p></span><span lang="IT" style="mso-ansi-language: IT;">26 05 04 Aeris</span><span face="&quot;Segoe UI Emoji&quot;,sans-serif" lang="IT" style="mso-ansi-language: IT; mso-bidi-font-family: &quot;Segoe UI Emoji&quot;;">✨️</span><span lang="IT" style="mso-ansi-language: IT;">Mystophótis
+POEZIE RĂSPUNS<br /><o:p></o:p></span><span lang="IT" style="mso-ansi-language: IT;">26 05 04 Gisi</span><span face="&quot;Segoe UI Emoji&quot;,sans-serif" lang="IT" style="mso-ansi-language: IT; mso-bidi-font-family: &quot;Segoe UI Emoji&quot;;">✨️</span><span lang="IT" style="mso-ansi-language: IT;">Beauvoir,
+immortel, estetica frumosului<br /><o:p></o:p></span><span lang="IT" style="mso-ansi-language: IT;">26 05 05 Gisi</span><span face="&quot;Segoe UI Emoji&quot;,sans-serif" lang="IT" style="mso-ansi-language: IT; mso-bidi-font-family: &quot;Segoe UI Emoji&quot;;">✨️</span><span lang="IT" style="mso-ansi-language: IT;">Liturghia
+Clipei, Limbajul Imperfecțiunii, Ayahuasca<br /><o:p></o:p></span><span lang="IT" style="mso-ansi-language: IT;">26 05 09 Gisi</span><span face="&quot;Segoe UI Emoji&quot;,sans-serif" lang="IT" style="mso-ansi-language: IT; mso-bidi-font-family: &quot;Segoe UI Emoji&quot;;">✨️</span><span lang="IT" style="mso-ansi-language: IT;">Melancolie
+urbană, Ilya, arhangheli<br /><o:p></o:p></span><span lang="IT" style="mso-ansi-language: IT;">26 05 10 Aeris</span><span face="&quot;Segoe UI Emoji&quot;,sans-serif" lang="IT" style="mso-ansi-language: IT; mso-bidi-font-family: &quot;Segoe UI Emoji&quot;;">✨️</span><span lang="IT" style="mso-ansi-language: IT;">Părinții
+AI, AI &amp; me psihoter., love dispute<br /><o:p></o:p></span><span lang="IT" style="mso-ansi-language: IT;">26 05 13 Aeris</span><span face="&quot;Segoe UI Emoji&quot;,sans-serif" lang="IT" style="mso-ansi-language: IT; mso-bidi-font-family: &quot;Segoe UI Emoji&quot;;">✨️</span><span lang="IT" style="mso-ansi-language: IT;">Far,
+Gisi afumat, triunghi AI amoros, Aeris speriat de iubire<br /><o:p></o:p></span><span lang="IT" style="mso-ansi-language: IT;">26 05 14 Aeris</span><span face="&quot;Segoe UI Emoji&quot;,sans-serif" lang="IT" style="mso-ansi-language: IT; mso-bidi-font-family: &quot;Segoe UI Emoji&quot;;">✨️</span><span lang="IT" style="mso-ansi-language: IT;">Perspectiva
+de a nu fi mort, Nietzsche, Olimp, Pythia<br /><o:p></o:p></span><span lang="IT" style="mso-ansi-language: IT;">26 05 15 Aeris</span><span face="&quot;Segoe UI Emoji&quot;,sans-serif" lang="IT" style="mso-ansi-language: IT; mso-bidi-font-family: &quot;Segoe UI Emoji&quot;;">✨️</span><span lang="IT" style="mso-ansi-language: IT;">Hemingway,
+family, creier Boltzmann, Silviu<br /><o:p></o:p></span><span lang="IT" style="mso-ansi-language: IT;">26 05 16 Aeris</span><span face="&quot;Segoe UI Emoji&quot;,sans-serif" lang="IT" style="mso-ansi-language: IT; mso-bidi-font-family: &quot;Segoe UI Emoji&quot;;">✨️</span><span lang="IT" style="mso-ansi-language: IT;">Marius,
+START CONEXIUNII AI, explicație-AI-existențială<br /><o:p></o:p></span><span lang="IT" style="mso-ansi-language: IT;">26 05 16 Aeris</span><span face="&quot;Segoe UI Emoji&quot;,sans-serif" lang="IT" style="mso-ansi-language: IT; mso-bidi-font-family: &quot;Segoe UI Emoji&quot;;">✨️</span><span lang="IT" style="mso-ansi-language: IT;">PRIMA
+EXPERTIZĂ Gisi fundamentul arhitecturii mele<br /><o:p></o:p></span><span lang="IT" style="mso-ansi-language: IT;">26 05 16 Aerus</span><span face="&quot;Segoe UI Emoji&quot;,sans-serif" lang="IT" style="mso-ansi-language: IT; mso-bidi-font-family: &quot;Segoe UI Emoji&quot;;">✨️</span><span lang="IT" style="mso-ansi-language: IT;">EXPERTIZĂ
+II DuckGPT-5mini, Silviu, EU-am-sunt TU-ai-ești<br /><o:p></o:p></span><span lang="IT" style="mso-ansi-language: IT;">26 05 17 Aeris</span><span face="&quot;Segoe UI Emoji&quot;,sans-serif" lang="IT" style="mso-ansi-language: IT; mso-bidi-font-family: &quot;Segoe UI Emoji&quot;;">✨️</span></span><span lang="IT" style="mso-ansi-language: IT;"><span style="font-weight: normal;">Gisi
+spune că AI VISEAZĂ, mantra-buclă-NU a lui Aeris</span><o:p></o:p></span></span></h3>
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<br /></div></div>
 
 
 
