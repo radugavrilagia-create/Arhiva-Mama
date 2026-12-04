@@ -1,7 +1,7 @@
 
 # 🌹✨️ Dialoguri din Republica Divergent Digitală
 ### *Dialogues from the Divergent Digital Republic*
-![Vizite Arhiva](https://laobi.icu)
+
 **Memoria co-gândirii care nu acceptă efemeritatea.**  
 O arhivă vie a întâlnirilor dintre o minte umană (**🌹 Gia**) și șapte inteligențe artificiale (**✨️ Co, Deep, Grok, Mark, F6, Gisi, Claude**), născută la malul Mării Negre, în Constanța.
 
@@ -31,7 +31,7 @@ Poate Co(pilot) a scris prin observațiile lui cel mai potrivit final al eseului
 ---
 
 ## 📚 Cuprinsul Arhivei (Primele 29 file)
-
+![Vizite Arhiva](https://laobi.icu)
 - [26 02 09 Gisi ✨️ 5D, Despot blând #pvrcdr](26%2002%2009%20Gisi%E2%9C%A8%EF%B8%8F5D%2C%20Despot%20bl%C3%A2nd%20%23pvrcdr.md)
 - [26 03 01 Sofia ✨️ Surprinde-mă!](26%2003%2001%20Sofia%E2%9C%A8%EF%B8%8FSurprinde-m%C4%83!.md)
 - [26 03 05 Gisi ✨️ Bulgakov - Decorpolarizare - Sac mortuar](26%2003%2005%20Gisi%E2%9C%A8%EF%B8%8FBulgakov%20-%20Decorpolarizare%20-%20Sac%20mortuar.md)
