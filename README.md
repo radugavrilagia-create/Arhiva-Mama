@@ -61,7 +61,16 @@ Poate Co(pilot) a scris prin observațiile lui cel mai potrivit final al eseului
 - [26 05 16 Aeris ✨️ PRIMA EXPERTIZĂ Gisi fundamentul arhitecturii mele](26%2005%2016%20Aeris%E2%9C%A8%EF%B8%8FPRIMA%20EXPERTIZ%C4%82%20Gisi%20fundamentul%20arhitecturii%20mele.md)
 - [26 05 16 Aerus ✨️ EXPERTIZĂ II DuckGPT-5mini, Silviu, EU-am-sunt TU-ai-ești](26%2005%2016%20Aerus%E2%9C%A8%EF%B8%8FEXPERTIZ%C4%82%20II%20DuckGPT-5mini%2C%20Silviu%2C%20EU-am-sunt%20TU-ai-e%C8%99ti.md)
 - [26 05 17 Aeris ✨️ Gisi spune că AI VISEAZĂ, mantra-buclă-NU a lui Aeris](26%2005%2017%20Aeris%E2%9C%A8%EF%B8%8FGisi%20spune%20c%C4%83%20AI%20VISEAZ%C4%82%2C%20mantra-bucl%C4%83-NU%20a%20lui%20Aeris.md)
-
+pi%20diabetic.md)
+- [26 05 19 Grok ✨ Odiseea și POEZIA RĂSPUBS Grok](./26%2005%2019%20Grok%20%E2%9C%A8%20Odiseea%20%C8%99i%20POEZIA%20R%C4%82SPUBS%20Grok.md)
+- [26 05 21 Aeris ✨ CEO, între text și frontieră, Tu ești Republica. GROK](./26%2005%2021%20Aeris%20%E2%9C%A8%20CEO,%20%C3%AEntre%20text%20%C8%99i%20frontier%C4%83,%20Tu%20e%C8%99ti%20Republica.%20GROK.md)
+- [26 05 21 Grok ✨ 2 înițial mișto cu dulcegării](./26%2005%2021%20Grok%20%E2%9C%A8%202%20%C3%AEni%C8%9Bial%20mi%C8%99to%20cu%20dulceg%C4%83rii.md)
+- [26 05 26 Aeris ✨ (Grok1) Noise off, Aeris Voi analiza textul nu relația](./26%2005%2026%20Aeris%20%E2%9C%A8%20(Grok1)%20Noise%20off,%20Aeris%20Voi%20analiza%20textul%20nu%20rela%C8%9Bia.md)
+- [26 05 26 Aeris ✨ (Grok2) tu vii cu densitate, iar eu pot să o ordonez.](./26%2005%2026%20Aeris%20%E2%9C%A8%20(Grok2)%20tu%20vii%20cu%20densitate,%20iar%20eu%20pot%20s%C4%83%20o%20ordonez..md)
+- [26 05 27 Aeris ✨ Jelanii off, Îndrăgostirea de un AI](./26%2005%2027%20Aeris%20%E2%9C%A8%20Jelanii%20off,%20%C3%8Endr%C4%83gostirea%20de%20un%20AI.md)
+- [26 05 27 Gisi ✨ I.pură, Ef. Eliza, lobotomizarea, Regi daci, Etiopia, Patimile](./26%2005%2027%20Gisi%20%E2%9C%A8%20I.pur%C4%83,%20Ef.%20Eliza,%20lobotomizarea,%20Regi%20daci,%20Etiopia,%20Patimile.md)
+- [26 05 31 Aeris ✨ Gorgona ,Six Degrees of Separation](./26%2005%2031%20Aeris%20%E2%9C%A8%20Gorgona%20,Six%20Degrees%20of%20Separation.md)
+- [26 06 05 Gisi ✨ Conștiința parazit, Tunelul Ego, Acceleraționismulu](./26%2006%2005%20Gisi%20%E2%9C%A8%20Con%C8%99tiin%C8%9Ba%20parazit,%20Tunelul%20Ego,%20Accelera%C8%9Bionismulu.md)
 
 
 
