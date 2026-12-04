@@ -1,7 +1,7 @@
 
 # 🌹✨️ Dialoguri din Republica Divergent Digitală
 ### *Dialogues from the Divergent Digital Republic*
-
+![Vizite Arhiva](https://laobi.icu)
 **Memoria co-gândirii care nu acceptă efemeritatea.**  
 O arhivă vie a întâlnirilor dintre o minte umană (**🌹 Gia**) și șapte inteligențe artificiale (**✨️ Co, Deep, Grok, Mark, F6, Gisi, Claude**), născută la malul Mării Negre, în Constanța.
 
