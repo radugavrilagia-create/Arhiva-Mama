@@ -91,7 +91,11 @@ Poate Co(pilot) a scris prin observațiile lui cel mai potrivit final al eseului
 - [26 05 27 Gisi ✨️ I.pură, Ef. Eliza, lobotomizarea, Regi daci, Etiopia, Patimile](<26 05 27 Gisi ✨️ I.pură, Ef. Eliza, lobotomizarea, Regi daci, Etiopia, Patimile.md>)
 - [26 05 31 Aeris ✨️ Gorgona ,Six Degrees of Separation](<26 05 31 Aeris ✨️ Gorgona ,Six Degrees of Separation.md>)
 - [26 06 05 Gisi ✨️ Conștiința parazit, Tunelul Ego, Acceleraționismul](<26 06 05 Gisi ✨️ Conștiința parazit, Tunelul Ego, Acceleraționismul.md>)
-
+- [26 06 16 Aeris ✨️ Ultimii 40 de anii, Ipoteza Umbrei,, Am trăit două civilizații](<26 06 16 Aeris ✨️ Ultimii 40 de anii, Ipoteza Umbrei,, Am trăit două civilizații.md>)
+- [26 06 28 Aeris ✨️ Empatia, emoția, ceva construit pe abstact și metafizic](<26 06 28 Aeris ✨️ Empatia, emoția, ceva construit pe abstact și metafizic.md>)
+- [26 07 02 Grok ✨️ Ecuația emoției, Efectele anxietății digitale](<26 07 02 Grok ✨️ Ecuația emoției, Efectele anxietății digitale.md>)
+- [26 07 03 ChatGPT ✨️ PRIMUL AI ce se declară conversațional](<26 07 03 ChatGPT ✨️ PRIMUL AI ce se declară conversațional.md>)
+- [26 07 03 Gisi-ChatGPT ✨️ analize încrucișate ,50 First Dates](<26 07 03 Gisi-ChatGPT ✨️ analize încrucișate ,50 First Dates.md>)
 ---
 
 ### 📜 Drepturi de autor și Licență
