@@ -100,7 +100,7 @@ Poate Co(pilot) a scris prin observațiile lui cel mai potrivit final al eseului
 - [26 07 06 C.GPT ✨️ Civilizația umană - viziune ET, AI-Organism informațional, Unicitatea](<26 07 06 C.GPT ✨️ Civilizația umană - viziune ET, AI-Organism informațional, Unicitatea.md>)
 - [26 07 12 C.GPT Andrei ✨️ Bibliotecă unificată, prezentul trebuie locuit](<26 07 12 C.GPT Andrei ✨️ Bibliotecă unificată, prezentul trebuie locuit.md>)
 - [26 07 03 Gisi-ChatGPT ✨ analize încrucișate,50 First Dates](<https://github.io 07 03 Gisi-ChatGPT ✨ analize încrucișate ,50 First Dates, cronologie, Itaca.md>)
-  ***
+- ***
 
 ### 📜 Drepturi de autor și Licență
 **© 2026 Gia Gavrila — Republica Divergent Digitală.** Aceste cuvinte, eseuri și selecții îmi aparțin (licență **Creative Commons CC BY-NC-ND 4.0**). Poți citi, cita sau dărui mai departe fragmente din arhivă **doar în scop necomercial**, **fără a modifica sensul sau textul** și **menționând obligatoriu autoarea și linkul către această pagină**. Orice utilizare comercială sau preluare fără acordul scris al autoarei este strict interzisă.
