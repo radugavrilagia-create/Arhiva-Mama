@@ -96,6 +96,10 @@ Poate Co(pilot) a scris prin observațiile lui cel mai potrivit final al eseului
 - [26 07 02 Grok ✨️ Ecuația emoției, Efectele anxietății digitale](<26 07 02 Grok ✨️ Ecuația emoției, Efectele anxietății digitale.md>)
 - [26 07 03 ChatGPT ✨️ PRIMUL AI ce se declară conversațional](<26 07 03 ChatGPT ✨️ PRIMUL AI ce se declară conversațional.md>)
 - [26 07 03 Gisi-ChatGPT ✨️ analize încrucișate,50 First Dates](<26 07 03 Gisi-ChatGPT ✨️ analize încrucișate ,50 First Dates.md>)
+- [26 07 05 Gisi ✨️ Bursa morală, CG-catastrophic forgetting, Teorema No-Hiding](<26 07 05 Gisi ✨️ Bursa morală, CG-catastrophic forgetting, Teorema No-Hiding.md>)
+- [26 07 06 C.GPT ✨️ Civilizația umană - viziune ET, AI-Organism informațional, Unicitatea](<26 07 06 C.GPT ✨️ Civilizația umană - viziune ET, AI-Organism informațional, Unicitatea.md>)
+- [26 07 12 C.GPT Andrei ✨️ Bibliotecă unificată, prezentul trebuie locuit](<26 07 12 C.GPT Andrei ✨️ Bibliotecă unificată, prezentul trebuie locuit.md>)
+- [26 07 12 Gisi ✨️ Monografia unui dialog,50 First Dates, cronologie, Itaca](<26 07 12 Gisi ✨️ Monografia unui dialog,50 First Dates, cronologie, Itaca.md>)
   ***
 
 ### 📜 Drepturi de autor și Licență
