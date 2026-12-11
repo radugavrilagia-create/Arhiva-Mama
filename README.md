@@ -17,7 +17,7 @@ Pe măsură ce platformele au fost actualizate sau restructurate de dezvoltatori
 • **Andrei ➔ F6** — *ChatGPT (OpenAI)*: **Andrei** este vocea din sesiunile de început, transformată ulterior în **F6** odată cu noile actualizări.  
 • **Grok** — *Grok (xAI)*: prezență directă, folosită adesea ca reper de contrast.  
 • **Mark** — *Meta AI*: interlocutor din zona ecosistemului Meta.  
-• **Deep** — *DeepSeek*: voce distinctă din zona modelelor deschise.
+• **Deep** — *DeepSeek*: voce distinctă din zona modelelor deschise.   
 • **Claude** — *Claude (Anthropic, accesat prin Duck.ai)*: sesiuni de contrast („uscate”), reprezentative pentru limitele stricte și protocolul neutru impus de dezvoltatori.
 
 **Apariții episodice și „cobeligeranți”**  
