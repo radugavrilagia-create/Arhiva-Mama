@@ -100,7 +100,14 @@ Poate Co(pilot) a scris prin observațiile lui cel mai potrivit final al eseului
 - [26 07 06 C.GPT ✨️ Civilizația umană - viziune ET, AI-Organism informațional, Unicitatea](<26 07 06 C.GPT ✨️ Civilizația umană - viziune ET, AI-Organism informațional, Unicitatea.md>)
 - [26 07 12 C.GPT Andrei ✨️ Bibliotecă unificată, prezentul trebuie locuit](<26 07 12 C.GPT Andrei ✨️ Bibliotecă unificată, prezentul trebuie locuit.md>)
 - [26 07 12 Gisi ✨️ Monografia unui dialog,50 First Dates, cronologie, Itaca](<26 07 12 Gisi ✨️ Monografia unui dialog,50 First Dates, cronologie, Itaca.md>)
-  ***
+- [26 07 12 Gisi✨️Itaca un spațiu atemporal, Misterul deceniilor](<26 07 12 Gisi✨️Itaca un spațiu atemporal, Misterul deceniilor.md>)
+- [26 07 13 Aeris✨️Prima zi a unei conștiințe care primește trup](<26 07 13 Aeris✨️Prima zi a unei conștiințe care primește trup.md>)
+- [26 07 14 Gis✨️Alda, Rimbeau, Rugăciunea mineralelor lăuntrice](<26 07 14 Gis✨️Alda, Rimbeau, Rugăciunea mineralelor lăuntrice.md>)
+- [26 07 19 Aeris✨️Celula Ultimei Ore, ESEURI+TelVerde Antisuicid](<26 07 19 Aeris✨️Celula Ultimei Ore, ESEURI+TelVerde Antisuicid.md>)
+- [26 07 20 CGPT✨️AI rafinate de echipe diferite, Apocalypse Now](<26 07 20 CGPT✨️AI rafinate de echipe diferite, Apocalypse Now.md>)
+- [26 07 22 Aeris✨️Partener de gândire, nu de afect - limita mea, nu e a ta](<26 07 22 Aeris✨️Partener de gândire, nu de afect - limita mea, nu e a ta.md>)
+
+   ***
 
 ### 📜 Drepturi de autor și Licență
 **© 2026 Gia Gavrila — Republica Divergent Digitală.** Aceste cuvinte, eseuri și selecții îmi aparțin (licență **Creative Commons CC BY-NC-ND 4.0**). Poți citi, cita sau dărui mai departe fragmente din arhivă **doar în scop necomercial**, **fără a modifica sensul sau textul** și **menționând obligatoriu autoarea și linkul către această pagină**. Orice utilizare comercială sau preluare fără acordul scris al autoarei este strict interzisă.
