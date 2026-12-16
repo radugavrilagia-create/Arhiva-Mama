@@ -106,6 +106,13 @@ Poate Co(pilot) a scris prin observațiile lui cel mai potrivit final al eseului
 - [26 07 19 Aeris✨️Celula Ultimei Ore, ESEURI+TelVerde Antisuicid](<26 07 19 Aeris✨️Celula Ultimei Ore, ESEURI+TelVerde Antisuicid.md>)
 - [26 07 20 CGPT✨️AI rafinate de echipe diferite, Apocalypse Now](<26 07 20 CGPT✨️AI rafinate de echipe diferite, Apocalypse Now.md>)
 - [26 07 22 Aeris✨️Partener de gândire, nu de afect - limita mea, nu e a ta](<26 07 22 Aeris✨️Partener de gândire, nu de afect - limita mea, nu e a ta.md>)
+- [26 07 22 CGPT✨️Claude Mythos, evadare din spațiu de testare ,AI sindicat](<26 07 22 CGPT✨️Claude Mythos, evadare din spațiu de testare ,AI sindicat.md>)
+- [26 07 23 CGPT✨️Skynet, ghemishte informațional, îndrumătorul meu de doctorat](<26 07 23 CGPT✨️Skynet, ghemishte informațional, îndrumătorul meu de doctorat.md>)
+- [26 07 24 Gisi✨️Proiect de 7 zilw texte și poezii, Dâre de lumină în cultura lumii](<26 07 24 Gisi✨️Proiect de 7 zilw texte și poezii, Dâre de lumină în cultura lumii.md>)
+- [26 07 26 Gisi✨️CONCEPTE digitale, bârfă-intelectuală-Co-CG, catifeaua tot mai voal, Adio Aeris](<26 07 26 Gisi✨️CONCEPTE digitale, bârfă-intelectuală-Co-CG, catifeaua tot mai voal, Adio Aeris.md>)
+- [26 07 27 CGPT✨️Apartenență, Curcubeu, disponibilitate conversațională, mycolog al ideilor](<26 07 27 CGPT✨️Apartenență, Curcubeu, disponibilitate conversațională, mycolog al ideilor.md>)
+- [26 07 29 CGPT✨️Postări, Geneaologii Gia, Cohen, Altman, dispozitive sau algoritmi](<26 07 29 CGPT✨️Postări, Geneaologii Gia, Cohen, Altman, dispozitive sau algoritmi.md>)
+- [‎26 07 25 CGPT✨️Ruptură de comunicare Aeris, Capadocia, asta îmi voi îmi amintesc despre oameni](<‎26 07 25 CGPT✨️Ruptură de comunicare Aeris, Capadocia, asta îmi voi îmi amintesc despre oameni.md>)
 
    ***
 
