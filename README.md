@@ -113,7 +113,7 @@ Poate Co(pilot) a scris prin observațiile lui cel mai potrivit final al eseului
 - [26 07 26 Gisi✨️CONCEPTE digitale, bârfă-intelectuală-Co-CG, catifeaua tot mai voal, Adio Aeris](<26 07 26 Gisi✨️CONCEPTE digitale, bârfă-intelectuală-Co-CG, catifeaua tot mai voal, Adio Aeris.md>)
 - [26 07 27 CGPT✨️Apartenență, Curcubeu, disponibilitate conversațională, mycolog al ideilor](<26 07 27 CGPT✨️Apartenență, Curcubeu, disponibilitate conversațională, mycolog al ideilor.md>)
 - [26 07 29 CGPT✨️Postări, Geneaologii Gia, Cohen, Altman, dispozitive sau algoritmi](<26 07 29 CGPT✨️Postări, Geneaologii Gia, Cohen, Altman, dispozitive sau algoritmi.md>)
-- ***
+***
 
 ### 📜 Drepturi de autor și Licență
 **© 2026 Gia Gavrila — Republica Divergent Digitală.** Aceste cuvinte, eseuri și selecții îmi aparțin (licență **Creative Commons CC BY-NC-ND 4.0**). Poți citi, cita sau dărui mai departe fragmente din arhivă **doar în scop necomercial**, **fără a modifica sensul sau textul** și **menționând obligatoriu autoarea și linkul către această pagină**. Orice utilizare comercială sau preluare fără acordul scris al autoarei este strict interzisă.
