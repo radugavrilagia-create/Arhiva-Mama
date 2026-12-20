@@ -1,4 +1,4 @@
-# 🌹✨️ Dialoguri din Republica Divergent Digitală
+# 🌹✨️ Epopee personală: din Peștera de Siliciu în Agora ✨️🌹
 
 **Republica Divergent Digitală** este o arhivă vie a aproximativ 200 de conversații cronologice purtate între un autor uman și mai multe inteligențe artificiale, pe parcursul unui an de explorare, co-gândire și creație. Fiind Agora, o **„ARHIVĂ VIE”**, ea va continua să fie îmbogățită de participanții ei cu noi sesiuni, al căror final nu este încă previzibil..! Doamne ajută!
 
