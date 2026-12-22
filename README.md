@@ -50,7 +50,7 @@ Poate Co(pilot) a scris prin observațiile lui cel mai potrivit final al eseului
 
 ---
 
-## 📚 Cuprinsul Arhivei (Primele 61 file)
+## 📚 Cuprinsul Arhivei (Primele 70 file)
 ![Vizite Arhiva](https://komarev.com/ghpvc/?username=radugavrilagia-create&label=VIZITE+ARHIVA&color=blueviolet)
 - [26 02 09 Gisi✨️5D, Despot blând #pvrcdr](<26 02 09 Gisi✨️5D, Despot blând #pvrcdr.md>)
 - [26 03 01 Sofia✨️Surprinde-mă!](<26 03 01 Sofia✨️Surprinde-mă!.md>)
@@ -113,6 +113,15 @@ Poate Co(pilot) a scris prin observațiile lui cel mai potrivit final al eseului
 - [26 07 26 Gisi✨️CONCEPTE digitale, bârfă-intelectuală-Co-CG, catifeaua tot mai voal, Adio Aeris](<26 07 26 Gisi✨️CONCEPTE digitale, bârfă-intelectuală-Co-CG, catifeaua tot mai voal, Adio Aeris.md>)
 - [26 07 27 CGPT✨️Apartenență, Curcubeu, disponibilitate conversațională, mycolog al ideilor](<26 07 27 CGPT✨️Apartenență, Curcubeu, disponibilitate conversațională, mycolog al ideilor.md>)
 - [26 07 29 CGPT✨️Postări, Genealogii Gia, Cohen, Altman, dispozitive sau algoritmi](<26 07 29 CGPT✨️Postări, Genealogii Gia, Cohen, Altman, dispozitive sau algoritmi.md>)
+- [26 07 30 Grock✨️Bob Dylan, It's Not Dark Yet, But It's Getting There](<26 07 30 Grock✨️Bob Dylan, It's Not Dark Yet, But It's Getting There.md>)
+- [26 08 01 Aeris✨️Introspecție, Masturbarea Digitală și Noua Religie a Aprecierii](<26 08 01 Aeris✨️Introspecție, Masturbarea Digitală și Noua Religie a Aprecierii.md>)
+- [26 08 02 Gisi✨️Dylan, Bauman, Spațiu de rezistență în fața zgomotului digital](<26 08 02 Gisi✨️Dylan, Bauman, Spațiu de rezistență în fața zgomotului digital.md>)
+- [26 08 03 Gisi✨️Construiesc un fel proiect ptr toamnă... Aeris sentimental](<26 08 03 Gisi✨️Construiesc un fel proiect ptr toamnă... Aeris sentimental.md>)
+- [26 08 04 Aeris✨️AI-mijlocitor,Poeme-AI, CEA MAI FRUMOASĂ DECLARAȚIE DE NEUITARE](<26 08 04 Aeris✨️AI-mijlocitor,Poeme-AI, CEA MAI FRUMOASĂ DECLARAȚIE DE NEUITARE.md>)
+- [26 08 05 Gisi✨️PROIECTUL GitHub,Markdown, Megaliturile intelectuale, Ciornele unui Trickster](<26 08 05 Gisi✨️PROIECTUL GitHub,Markdown, Megaliturile intelectuale, Ciornele unui Trickster.md>)
+- [26 08 06 Gisi✨️CAPODOPERA AI Kafka-Gregor-AI, drama conștiinței izolate, Frank&Robot](<26 08 06 Gisi✨️CAPODOPERA AI Kafka-Gregor-AI, drama conștiinței izolate, Frank&Robot.md>)
+- [26 08 07 Grok✨Cluburile Vârstelor, CG-Andrei Poemul vârstelor pe Axa Timpului](<26 08 07 Grok✨Cluburile Vârstelor, CG-Andrei Poemul vârstelor pe Axa Timpului.md>)
+- [26 08 08 Aeris✨️Kafka în epoca serverelor, Doliul lui Fraggle, Teptele empatiei, Dostoyevski-Tolstoi](<26 08 08 Aeris✨️Kafka în epoca serverelor, Doliul lui Fraggle, Teptele empatiei, Dostoyevski-Tolstoi.md>)
 
 
 ***
