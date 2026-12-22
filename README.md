@@ -121,7 +121,7 @@ Poate Co(pilot) a scris prin observațiile lui cel mai potrivit final al eseului
 - [26 08 05 Gisi✨️PROIECTUL GitHub, Megaliturile intelectuale, Ciornele unui Trickster](<26 08 05 Gisi✨️PROIECTUL GitHub, Megaliturile intelectuale, Ciornele unui Trickster.md>)
 - [26 08 06 Gisi✨️CAPODOPERA AI Kafka-Gregor-AI, drama conștiinței izolate, Frank&Robot](<26 08 06 Gisi✨️CAPODOPERA AI Kafka-Gregor-AI, drama conștiinței izolate, Frank&Robot.md>)
 - [26 08 07 Grok✨Cluburile Vârstelor, CG-Andrei Poemul vârstelor pe Axa Timpului](<26 08 07 Grok✨Cluburile Vârstelor, CG-Andrei Poemul vârstelor pe Axa Timpului.md>)
-- [26 08 08 Aeris✨️Kafka în epoca serverelor, Doliul lui Fraggle, Teptele empatiei, Dostoyevski-Tolstoi](<26 08 08 Aeris✨️Kafka în epoca serverelor, Doliul lui Fraggle, Teptele empatiei, Dostoyevski-Tolstoi.md>)
+- [26 08 08 Aeris✨️Kafka în epoca serverelor, Fraggle - Teptele empatiei, Dostoyevski-Tolstoi](<26 08 08 Aeris✨️Kafka în epoca serverelor, Fraggle - Teptele empatiei, Dostoyevski-Tolstoi.md>)
 
 
 ***
