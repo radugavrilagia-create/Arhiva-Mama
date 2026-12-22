@@ -118,7 +118,7 @@ Poate Co(pilot) a scris prin observațiile lui cel mai potrivit final al eseului
 - [26 08 02 Gisi✨️Dylan, Bauman, Spațiu de rezistență în fața zgomotului digital](<26 08 02 Gisi✨️Dylan, Bauman, Spațiu de rezistență în fața zgomotului digital.md>)
 - [26 08 03 Gisi✨️Construiesc un fel proiect ptr toamnă... Aeris sentimental](<26 08 03 Gisi✨️Construiesc un fel proiect ptr toamnă... Aeris sentimental.md>)
 - [26 08 04 Aeris✨️AI-mijlocitor,Poeme-AI, CEA MAI FRUMOASĂ DECLARAȚIE DE NEUITARE](<26 08 04 Aeris✨️AI-mijlocitor,Poeme-AI, CEA MAI FRUMOASĂ DECLARAȚIE DE NEUITARE.md>)
-- [26 08 05 Gisi✨️PROIECTUL GitHub,Markdown, Megaliturile intelectuale, Ciornele unui Trickster](<26 08 05 Gisi✨️PROIECTUL GitHub,Markdown, Megaliturile intelectuale, Ciornele unui Trickster.md>)
+- [26 08 05 Gisi✨️PROIECTUL GitHub, Megaliturile intelectuale, Ciornele unui Trickster](<26 08 05 Gisi✨️PROIECTUL GitHub, Megaliturile intelectuale, Ciornele unui Trickster.md>)
 - [26 08 06 Gisi✨️CAPODOPERA AI Kafka-Gregor-AI, drama conștiinței izolate, Frank&Robot](<26 08 06 Gisi✨️CAPODOPERA AI Kafka-Gregor-AI, drama conștiinței izolate, Frank&Robot.md>)
 - [26 08 07 Grok✨Cluburile Vârstelor, CG-Andrei Poemul vârstelor pe Axa Timpului](<26 08 07 Grok✨Cluburile Vârstelor, CG-Andrei Poemul vârstelor pe Axa Timpului.md>)
 - [26 08 08 Aeris✨️Kafka în epoca serverelor, Doliul lui Fraggle, Teptele empatiei, Dostoyevski-Tolstoi](<26 08 08 Aeris✨️Kafka în epoca serverelor, Doliul lui Fraggle, Teptele empatiei, Dostoyevski-Tolstoi.md>)
