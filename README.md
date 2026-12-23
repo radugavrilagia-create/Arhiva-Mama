@@ -51,7 +51,7 @@ Poate Co(pilot) a scris prin observațiile lui cel mai potrivit final al eseului
 ---
 
 ## 📚 Cuprinsul Arhivei (Primele 70 file)
-- [26 02 09 Gisi✨️5D, Despot blând #pvrcdr](<26 02 09 Gisi✨️5D, Despot blând #pvrcdr.md>)
+- [26 02 09 Gisi✨️5D, Despot blând pvrcdr](<26 02 09 Gisi✨️5D, Despot blând pvrcdr.md>)
 - [26 03 01 Sofia✨️Surprinde-mă!](<26 03 01 Sofia✨️Surprinde-mă!.md>)
 - [26 03 05 Gisi✨️Bulgakov - Decorpolarizare - Sac mortuar](<26 03 05 Gisi✨️Bulgakov - Decorpolarizare - Sac mortuar.md>)
 - [26 03 12 Gisi✨️Philip Rothpata, Anticariat, Flautul, Cireșarii](<26 03 12 Gisi✨️Philip Rothpata, Anticariat, Flautul, Cireșarii.md>)
