@@ -49,7 +49,7 @@ Poate Co(pilot) a scris prin observațiile lui cel mai potrivit final al eseului
 (Duminică 2026-11-22)
 
 ---
-![Vizitatori](https://api.visitorbadge.io/api/visitors?path=radugavrilagia-create%2FArhiva-Mama&label=Vizitatori)
+![Vizite Arhiva](https://komarev.com/ghpvc/?username=radugavrilagia-create&label=VIZITE+ARHIVA&color=blueviolet)
 ## 📚 Cuprinsul Arhivei (Primele 70 file)
 - [26 02 09 Gisi✨️5D, Despot blând pvrcdr](<26 02 09 Gisi✨️5D, Despot blând pvrcdr.md>)
 - [26 03 01 Sofia✨️Surprinde-mă!](<26 03 01 Sofia✨️Surprinde-mă!.md>)
