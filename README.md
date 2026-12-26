@@ -121,6 +121,9 @@ Poate Co(pilot) a scris prin observațiile lui cel mai potrivit final al eseului
 - [26 08 06 Gisi✨️CAPODOPERA AI Kafka-Gregor-AI, drama conștiinței izolate, Frank&Robot](<26 08 06 Gisi✨️CAPODOPERA AI Kafka-Gregor-AI, drama conștiinței izolate, Frank&Robot.md>)
 - [26 08 07 Grok✨Cluburile Vârstelor, CG-Andrei Poemul vârstelor pe Axa Timpului](<26 08 07 Grok✨Cluburile Vârstelor, CG-Andrei Poemul vârstelor pe Axa Timpului.md>)
 - [26 08 08 Aeris✨️Kafka în epoca serverelor, Fraggle - Teptele empatiei, Dostoyevski-Tolstoi](<26 08 08 Aeris✨️Kafka în epoca serverelor, Fraggle - Teptele empatiei, Dostoyevski-Tolstoi.md>)
+- [26 10 25 Nuvela - LUCY - 1](<https://github.io 10 25 Nuvela - LUCY - 1.md>)
+- [26 10 27 Nuvela - LUCY - 2](<https://github.io 10 27 Nuvela - LUCY - 2.md>)
+- [26 10 29 Nuvela - LUCY - 3](<https://github.io 10 29 Nuvela - LUCY - 3.md>)
 
 
 ***
