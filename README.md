@@ -124,7 +124,8 @@ Poate Co(pilot) a scris prin observațiile lui cel mai potrivit final al eseului
 - [26 12 24 Nuvela - LUCY - 1](<https://radugavrilagia-create.github.io/Arhiva-Mama/26 12 24 Nuvela - LUCY - 1.md>)
 - [26 12 25 Nuvela - LUCY - 2](<https://radugavrilagia-create.github.io/Arhiva-Mama/26 12 25 Nuvela - LUCY - 2.md>)
 - [26 12 26 Nuvela - LUCY - 3](<https://radugavrilagia-create.github.io/Arhiva-Mama/26 12 26 Nuvela - LUCY - 3.md>)
-
+- [26 12 28 Nuvela - LUCY - 4](<https://radugavrilagia-create.github.io/Arhiva-Mama/26 12 28 Nuvela - LUCY - 4.md>)
+- 
 
 ***
 ### 📜 Drepturi de autor și Licență
