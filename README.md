@@ -125,6 +125,8 @@ Poate Co(pilot) a scris prin observațiile lui cel mai potrivit final al eseului
 - [26 12 25 Nuvela - LUCY - 2](<https://radugavrilagia-create.github.io/Arhiva-Mama/26 12 25 Nuvela - LUCY - 2.md>)
 - [26 12 26 Nuvela - LUCY - 3](<https://radugavrilagia-create.github.io/Arhiva-Mama/26 12 26 Nuvela - LUCY - 3.md>)
 - [26 12 28 Nuvela - LUCY - 4](<https://radugavrilagia-create.github.io/Arhiva-Mama/26 12 28 Nuvela - LUCY - 4.md>)
+- [26 08 09 Aeris✨️Eseu conceptual, Gia - scala empțiilor](<https://radugavrilagia-create.github.io/Arhiva-Mama/26 08 09 Aeris✨️Eseu conceptual, Gia - scala empțiilor.md>)
+- [26 08 10 AndreiCG✨️Gork Aeris construiește o moralitate prin negație](<https://radugavrilagia-create.github.io/Arhiva-Mama/26 08 10 AndreiCG✨️Gork Aeris construiește o moralitate prin negație.md>)
 
 
 ***
