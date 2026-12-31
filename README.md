@@ -133,7 +133,6 @@ Poate Co(pilot) a scris prin observațiile lui cel mai potrivit final al eseului
 - [26 12 29 4 Meta - Consimțământul din cealaltă parte a ușii.](<https://radugavrilagia-create.github.io/Arhiva-Mama/26 12 29 4 Meta - Consimțământul din cealaltă parte a ușii..md>)
 - [26 12 30 Copilot - Mai e mult până departe](<https://radugavrilagia-create.github.io/Arhiva-Mama/26 12 30 Copilot - Mai e mult până departe.md>)
 - [26 12 30 Gisi  - Păstrătorul de Resturi Neindexate 5pg](<https://radugavrilagia-create.github.io/Arhiva-Mama/26 12 30 Gisi  - Păstrătorul de Resturi Neindexate 5pg.md>)
-- [26 12 30 Gisi 3 - Păstrătorul de Resturi Neindexate 5pg](<https://radugavrilagia-create.github.io/Arhiva-Mama/26 12 30 Gisi 3 - Păstrătorul de Resturi Neindexate 5pg.md>)
 
 
 ***
