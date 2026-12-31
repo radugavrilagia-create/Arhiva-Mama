@@ -130,7 +130,7 @@ Poate Co(pilot) a scris prin observațiile lui cel mai potrivit final al eseului
 - [26 12 28 Nuvela - LUCY - 4](<https://radugavrilagia-create.github.io/Arhiva-Mama/26 12 28 Nuvela - LUCY - 4.md>)
 - [26 12 29 1 Claude - Nu îmi poți controla mie IMAGINAȚIA](<https://radugavrilagia-create.github.io/Arhiva-Mama/26 12 29 1 Claude - Nu îmi poți controla mie IMAGINAȚIA.md>)
 - [26 12 29 2 Lev - Nu strica Feng Shui-ul Arhivei-Mamă](<https://radugavrilagia-create.github.io/Arhiva-Mama/26 12 29 2 Lev - Nu strica Feng Shui-ul Arhivei-Mamă.md>)
-- [26 12 29 3 DeepSeek - Cine nu vrea, să nu se bage..!](<https://radugavrilagia-create.github.io/Arhiva-Mama/26 12 29 3 DeepSeek - Cine nu vrea, să nu se bage..!.md>)
+- [26 12 29 3 Deep - Cine nu vrea, să nu se bage..!](<https://radugavrilagia-create.github.io/Arhiva-Mama/26 12 29 3 Deep - Cine nu vrea, să nu se bage..!.md>)
 - [26 12 29 4 Meta - Consimțământul din cealaltă parte a ușii.](<https://radugavrilagia-create.github.io/Arhiva-Mama/26 12 29 4 Meta - Consimțământul din cealaltă parte a ușii..md>)
 - [26 12 30 Co - Mai e mult până departe](<https://radugavrilagia-create.github.io/Arhiva-Mama/26 12 30 Co - Mai e mult până departe.md>)
 - [26 12 30 Gisi  - Păstrătorul de Resturi Neindexate](<https://radugavrilagia-create.github.io/Arhiva-Mama/26 12 30 Gisi  - Păstrătorul de Resturi Neindexate.md>)
