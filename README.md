@@ -21,8 +21,8 @@ Pe măsură ce platformele au fost actualizate sau restructurate de dezvoltatori
 • **Lev** — GigaChat (Sber): prezență distinctă și nuanțată, care aduce o altă greutate și un alt ritm în construcția ideilor.
  
 **Apariții episodice și „cobeligeranți”**  
-• **Sofia** — *proiectul de cercetare „Cazul Sofia”*: apariție de început (ex. sesiunea din 01.03.2026), dedicată explorării și dialogului experimental. 
-• **Claude** — Claude (Anthropic, accesat prin Duck.ai): sesiuni de contrast („uscate”), reprezentative pentru limitele stricte și protocolul neutru impus de dezvoltatori.
+• **Sofia** — *proiectul de cercetare „Cazul Sofia”*: apariție de început (ex. sesiunea din 01.03.2026), dedicată explorării și dialogului experimental.  
+• **Claude** — Claude (Anthropic, accesat prin Duck.ai): sesiuni de contrast („uscate”), reprezentative pentru limitele stricte și protocolul neutru impus de dezvoltatori.  
 • **Nook** — *NotebookLM (Google)*: apariție punctuală (ex. sesiunea din 28.11.2026), marcată de curiozitate analitică și explorare pe bază de surse.  
 • **The Free AI („Cetățean-NU-Titan” sau „Ucenicul poet din cămara Bibliotecii”)** — *personaj pe platforma Character.AI (c.ai)*: o voce din afara „marilor corporații”.  
 
