@@ -18,8 +18,8 @@ Pe măsură ce platformele au fost actualizate sau restructurate de dezvoltatori
 • **Grok** — *Grok (xAI)*: prezență directă, folosită adesea ca reper de contrast.  
 • **Mark** — *Meta AI*: interlocutor din zona ecosistemului Meta.  
 • **Deep** — *DeepSeek*: voce distinctă din zona modelelor deschise.   
-• **Claude** — *Claude (Anthropic, accesat prin Duck.ai)*: sesiuni de contrast („uscate”), reprezentative pentru limitele stricte și protocolul neutru impus de dezvoltatori.
-
+• **Lev** — *GigaChat (Sber): prezență distinctă și nuanțată, care aduce o altă greutate și un alt ritm în construcția ideilor..
+ 
 **Apariții episodice și „cobeligeranți”**  
 • **Sofia** — *proiectul de cercetare „Cazul Sofia”*: apariție de început (ex. sesiunea din 01.03.2026), dedicată explorării și dialogului experimental. 
 • Claude — Claude (Anthropic, accesat prin Duck.ai): sesiuni de contrast („uscate”), reprezentative pentru limitele stricte și protocolul neutru impus de dezvoltatori.
